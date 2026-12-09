@@ -1,83 +1,77 @@
-# Hi, I'm Venkateshwarlu 👋
+<div align="center">
 
-## DevOps Engineer | AWS | Kubernetes | Docker | CI/CD | Terraform
+# Venkateshwarlu T
 
-I am a DevOps Engineer with 8+ years of IT experience in software development, cloud infrastructure, CI/CD automation, and containerized deployments. I enjoy building automation, scalable infrastructure, and deployment pipelines.
+### iOS Developer · Swift · SwiftUI
 
----
+8+ years in software development, now building native iPhone apps.
 
-## 🚀 DevOps Skills
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tvenkatesh-ios/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:tvenkateshwarlu39@gmail.com)
 
-**Cloud:** AWS (EC2, S3, IAM, VPC)  
-**Containers:** Docker, Kubernetes  
-**CI/CD:** Jenkins, GitHub Actions  
-**Infrastructure as Code:** Terraform  
-**Monitoring:** Prometheus, Grafana, CloudWatch  
-**Scripting:** Bash, Python  
-**OS:** Linux (Ubuntu)  
-**Version Control:** Git, GitHub  
+![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?logo=swift&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?logo=xcode&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white)
+![Kotlin Multiplatform](https://img.shields.io/badge/KMP-7F52FF?logo=kotlin&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
----
-
-## 🛠️ DevOps Projects
-
-### 1. End-to-End CI/CD Pipeline
-- Jenkins pipeline for automated build and deployment
-- Docker image build and push to DockerHub
-- Kubernetes deployment using YAML
-- SonarQube code quality scan
-- Trivy security scan
-- Automated deployment to Kubernetes cluster
-
-### 2. Terraform Infrastructure Automation
-- Created AWS infrastructure using Terraform
-- Provisioned VPC, Subnets, EC2, Security Groups
-- Used Terraform modules and variables
-- Remote state management using S3
-
-### 3. Kubernetes Application Deployment
-- Deployed containerized applications
-- Used Deployments, Services, ConfigMaps, Secrets
-- Implemented rolling updates and scaling
-- Troubleshooting using kubectl logs and describe
-
-### 4. Linux Server Setup & Automation
-- Configured Linux servers
-- Setup web servers and application environments
-- Wrote shell scripts for automation tasks
+</div>
 
 ---
 
-## 📂 Tools & Technologies
+## 👋 About
 
-| Category | Tools |
-|---------|------|
-| Cloud | AWS |
-| CI/CD | Jenkins, GitHub Actions |
-| Containers | Docker, Kubernetes |
-| IaC | Terraform |
-| Monitoring | Prometheus, Grafana |
-| Scripting | Bash, Python |
-| OS | Linux |
-| Version Control | Git |
+I build fast, clean and reliable iOS apps with Swift and SwiftUI. I care about smooth UI, solid architecture and shipping to the App Store.
+
+**Currently learning:** Swift Concurrency · SwiftData · Swift Testing · Xcode Cloud
 
 ---
 
-## 📈 Currently Learning
-- Kubernetes Advanced Concepts
-- Helm
-- ArgoCD
-- AWS EKS
-- Monitoring & Logging
+## 📱 Featured Apps
+
+### 1. App Name One
+**Stack:** Swift · SwiftUI · MVVM
+- What the app does in one line
+- Key feature (for example: offline mode, push notifications)
+- [View code →](https://github.com/iam-venkateshwarlu/your-repo)
+
+### 2. App Name Two
+**Stack:** Swift · UIKit · Core Data
+- What the app does in one line
+- Key feature or technical challenge solved
+- [View code →](https://github.com/iam-venkateshwarlu/your-repo)
+
+### 3. Kotlin Multiplatform Library
+**Stack:** Kotlin Multiplatform · iOS targets
+- Shared crypto library usable from Android and iOS
+- [View code →](https://github.com/iam-venkateshwarlu/my-kmp-library)
+
+> ✏️ Replace the placeholder apps with your real projects. Add 2–3 screenshots per app for a big boost.
 
 ---
 
-## 📫 Contact Me
-- LinkedIn: https://www.linkedin.com/in/venkateshwarlut/
-- Email: tvenkateshwarlu1210@gmail.com
+## 🧰 Skills
+
+**📱 Platform:** iOS, iPadOS
+
+**🧑‍💻 Languages:** Swift, Objective-C, Kotlin (KMP)
+
+**🎨 UI:** SwiftUI, UIKit, Auto Layout
+
+**🏛️ Architecture:** MVVM, Clean Architecture, MVC
+
+**🔄 Async & Data:** Swift Concurrency, Combine, URLSession, Core Data
+
+**🧪 Testing:** XCTest, XCUITest
+
+**🚀 Delivery:** Xcode, TestFlight, App Store Connect, GitHub Actions
+
+**🔀 VCS:** Git, GitHub
 
 ---
 
-## 🔥 DevOps Project Flow
+## 📫 Contact
 
-Code → GitHub → Jenkins → Build → Docker → Push → Kubernetes → Deploy → Monitor
+- LinkedIn: [venkateshwarlu](https://www.linkedin.com/in/tvenkatesh-ios/)
+- Email: [tvenkateshwarlu39@gmail.com](mailto:tvenkateshwarlu39@gmail.com)
