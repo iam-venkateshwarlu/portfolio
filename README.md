@@ -30,24 +30,11 @@ I build fast, clean and reliable iOS apps with Swift and SwiftUI. I care about s
 
 ## 📱 Featured Apps
 
-### 1. App Name One
-**Stack:** Swift · SwiftUI · MVVM
-- What the app does in one line
-- Key feature (for example: offline mode, push notifications)
-- [View code →](https://github.com/iam-venkateshwarlu/your-repo)
-
-### 2. App Name Two
-**Stack:** Swift · UIKit · Core Data
-- What the app does in one line
-- Key feature or technical challenge solved
-- [View code →](https://github.com/iam-venkateshwarlu/your-repo)
-
-### 3. Kotlin Multiplatform Library
+### 1. Kotlin Multiplatform Library
 **Stack:** Kotlin Multiplatform · iOS targets
 - Shared crypto library usable from Android and iOS
 - [View code →](https://github.com/iam-venkateshwarlu/my-kmp-library)
 
-> ✏️ Replace the placeholder apps with your real projects. Add 2–3 screenshots per app for a big boost.
 
 ---
 
